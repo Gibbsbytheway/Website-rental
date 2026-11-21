@@ -192,7 +192,7 @@ function asteria_faq() {
 		'fr' => array(
 			array(
 				'q' => "Quelles sont les heures d'arrivée et de départ ?",
-				'a' => "Le check-in (arrivée dans l'appartement) est possible à partir de 16h et le check-out (départ de l'appartement) doit être fait au plus tard à 11h. Les horaires précis peuvent varier légèrement selon le logement, voir la fiche du logement concerné.",
+				'a' => "Le check-in (arrivée dans l'appartement) est possible à partir de 16h et le check-out (départ du logement) doit être fait au plus tard à 11h à Massy et à 10h à la Villa Asteria. Voir la fiche du logement concerné.",
 			),
 			array(
 				'q' => 'Comment se déroule la remise des clés ?',
@@ -218,7 +218,7 @@ function asteria_faq() {
 		'en' => array(
 			array(
 				'q' => 'What are the check-in and check-out times?',
-				'a' => 'Check-in is possible from 4pm and check-out must be done by 11am at the latest. Exact times may vary slightly by property, see the relevant listing.',
+				'a' => 'Check-in is possible from 4pm and check-out must be done by 11am at the latest in Massy and by 10am at Villa Asteria. See the relevant listing.',
 			),
 			array(
 				'q' => 'How does key handover work?',
@@ -244,7 +244,7 @@ function asteria_faq() {
 		'it' => array(
 			array(
 				'q' => 'Quali sono gli orari di arrivo e partenza?',
-				'a' => "Il check-in è possibile a partire dalle 16:00 e il check-out deve essere effettuato entro le 11:00. Gli orari esatti possono variare leggermente in base all'alloggio, consulta la scheda dell'alloggio in questione.",
+				'a' => "Il check-in è possibile a partire dalle 16:00 e il check-out deve essere effettuato entro le 11:00 a Massy ed entro le 10:00 a Villa Asteria. Consulta la scheda dell'alloggio in questione.",
 			),
 			array(
 				'q' => 'Come avviene la consegna delle chiavi?',
@@ -270,7 +270,7 @@ function asteria_faq() {
 		'es' => array(
 			array(
 				'q' => '¿Cuáles son los horarios de entrada y salida?',
-				'a' => 'El check-in es posible a partir de las 16h y el check-out debe realizarse antes de las 11h como máximo. Los horarios exactos pueden variar ligeramente según el alojamiento, consulta la ficha del alojamiento correspondiente.',
+				'a' => 'El check-in es posible a partir de las 16h y el check-out debe realizarse antes de las 11h en Massy y antes de las 10h en Villa Asteria. Consulta la ficha del alojamiento correspondiente.',
 			),
 			array(
 				'q' => '¿Cómo se realiza la entrega de llaves?',
@@ -296,7 +296,7 @@ function asteria_faq() {
 		'pt' => array(
 			array(
 				'q' => 'Quais são os horários de check-in e check-out?',
-				'a' => 'O check-in é possível a partir das 16h e o check-out deve ser feito até às 11h, o mais tardar. Os horários exatos podem variar ligeiramente consoante o alojamento, consulte a ficha do alojamento em questão.',
+				'a' => 'O check-in é possível a partir das 16h e o check-out deve ser feito até às 11h em Massy e até às 10h na Villa Asteria. Consulte a ficha do alojamento em questão.',
 			),
 			array(
 				'q' => 'Como funciona a entrega das chaves?',
@@ -322,7 +322,7 @@ function asteria_faq() {
 		'de' => array(
 			array(
 				'q' => 'Wie sind die Check-in- und Check-out-Zeiten?',
-				'a' => 'Der Check-in ist ab 16 Uhr möglich, der Check-out muss spätestens um 11 Uhr erfolgen. Die genauen Zeiten können je nach Unterkunft leicht variieren, siehe die jeweilige Unterkunftsseite.',
+				'a' => 'Der Check-in ist ab 16 Uhr möglich, der Check-out muss in Massy spätestens um 11 Uhr und in der Villa Asteria spätestens um 10 Uhr erfolgen. Siehe die jeweilige Unterkunftsseite.',
 			),
 			array(
 				'q' => 'Wie funktioniert die Schlüsselübergabe?',
