@@ -71,7 +71,7 @@ function asteria_theme_activation() {
 			'_logement_adresse'      => '',
 			'_logement_ville'        => '79100 Thouars',
 			'_logement_prix_nuit'    => '380',
-			'_logement_voyageurs'    => '16',
+			'_logement_voyageurs'    => '15',
 			'_logement_chambres'     => '7',
 			'_logement_lits'         => '9',
 			'_logement_checkin'      => '16h00',
@@ -91,3 +91,29 @@ function asteria_theme_activation() {
 	asteria_seed_page( 'Contact', 'contact', '', 'page-contact.php' );
 }
 add_action( 'after_switch_theme', 'asteria_theme_activation' );
+
+/**
+ * Villa Asteria : capacité ramenée de 16 à 15 voyageurs (classement 3 étoiles du 28/11/2026,
+ * au-delà de 15 personnes l'hébergement relèverait des établissements recevant du public).
+ * Migration unique de la donnée enregistrée en base.
+ */
+function asteria_migrer_capacite_villa() {
+	if ( get_option( 'asteria_villa_capacite_15' ) ) {
+		return;
+	}
+	$villas = get_posts( array(
+		'post_type'      => 'logement',
+		'post_status'    => 'any',
+		'posts_per_page' => -1,
+		'meta_key'       => '_logement_superhote_id',
+		'meta_value'     => '11424374',
+		'fields'         => 'ids',
+	) );
+	foreach ( $villas as $villa_id ) {
+		if ( (int) get_post_meta( $villa_id, '_logement_voyageurs', true ) > 15 ) {
+			update_post_meta( $villa_id, '_logement_voyageurs', '15' );
+		}
+	}
+	update_option( 'asteria_villa_capacite_15', 1 );
+}
+add_action( 'init', 'asteria_migrer_capacite_villa' );

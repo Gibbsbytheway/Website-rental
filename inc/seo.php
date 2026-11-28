@@ -72,7 +72,7 @@ function asteria_seo_head() {
 	$title       = wp_get_document_title();
 	$url         = '';
 	$image       = get_template_directory_uri() . '/assets/img/hero/villa-piscine.jpg';
-	$description = 'Locations de vacances en réservation directe : Villa Asteria à Thouars (jusqu\'à 16 voyageurs, piscine chauffée) et QuietStay 20\' Paris à Massy, à 5 minutes de la gare TGV. Meilleur tarif garanti.';
+	$description = 'Locations de vacances en réservation directe : Villa Asteria à Thouars (jusqu\'à 15 voyageurs, piscine chauffée) et QuietStay 20\' Paris à Massy, à 5 minutes de la gare TGV. Meilleur tarif garanti.';
 	$type        = 'website';
 
 	if ( is_singular( 'logement' ) ) {
