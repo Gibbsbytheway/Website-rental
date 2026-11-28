@@ -78,7 +78,8 @@ add_action( 'save_post_logement', 'asteria_save_logement_meta' );
  */
 function asteria_logement_infos_keys( $post_id ) {
 	$par_logement = array(
-		'11424374' => array( 'infos.pmr_non' ), // Villa Asteria
+		'11424374' => array( 'infos.pmr_non', 'infos.animal' ),     // Villa Asteria
+		'11423762' => array( 'infos.pmr_non_gen', 'infos.animal' ), // QuietStay Massy
 	);
 	$id = (string) get_post_meta( $post_id, '_logement_superhote_id', true );
 	return isset( $par_logement[ $id ] ) ? $par_logement[ $id ] : array();

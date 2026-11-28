@@ -125,6 +125,22 @@ function asteria_translations() {
 			'pt' => 'Alojamento não acessível a pessoas com mobilidade reduzida: há um degrau de acesso ao duche.',
 			'de' => 'Nicht barrierefrei für Personen mit eingeschränkter Mobilität: Zur Dusche führt eine Stufe.',
 		),
+		'infos.pmr_non_gen'   => array(
+			'fr' => 'Logement non accessible aux personnes à mobilité réduite (PMR).',
+			'en' => 'Not accessible to people with reduced mobility.',
+			'it' => 'Alloggio non accessibile alle persone a mobilità ridotta.',
+			'es' => 'Alojamiento no accesible para personas con movilidad reducida.',
+			'pt' => 'Alojamento não acessível a pessoas com mobilidade reduzida.',
+			'de' => 'Nicht barrierefrei für Personen mit eingeschränkter Mobilität.',
+		),
+		'infos.animal'        => array(
+			'fr' => 'Un animal de compagnie est accepté, à condition qu\'il ne dégrade pas le logement et ne laisse pas de salissures.',
+			'en' => 'One pet is welcome, provided it does not damage the property or leave it dirty.',
+			'it' => 'È ammesso un animale domestico, a condizione che non danneggi l\'alloggio e non lo sporchi.',
+			'es' => 'Se admite una mascota, siempre que no dañe el alojamiento ni deje suciedad.',
+			'pt' => 'É aceite um animal de estimação, desde que não danifique o alojamento nem deixe sujidade.',
+			'de' => 'Ein Haustier ist willkommen, sofern es die Unterkunft weder beschädigt noch verschmutzt.',
+		),
 		'platforms.titre'     => array(
 			'fr' => 'Aussi disponible sur', 'en' => 'Also available on', 'it' => 'Disponibile anche su',
 			'es' => 'También disponible en', 'pt' => 'Também disponível em', 'de' => 'Auch verfügbar auf',
