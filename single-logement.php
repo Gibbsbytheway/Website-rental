@@ -48,6 +48,7 @@ while ( have_posts() ) :
 					</ul>
 				</div>
 			<?php endif; ?>
+			<?php asteria_logement_infos( get_the_ID() ); ?>
 		</section>
 
 		<section class="booking-widget container">
@@ -87,6 +88,8 @@ while ( have_posts() ) :
 						</ul>
 					</div>
 				<?php endif; ?>
+
+				<?php asteria_logement_infos( get_the_ID() ); ?>
 
 				<?php if ( $checkin || $checkout ) : ?>
 					<div class="logement-detail__horaires">

@@ -113,6 +113,18 @@ function asteria_translations() {
 			'pt' => '%1$s quartos · %2$s camas · %3$s hóspedes',
 			'de' => '%1$s Schlafzimmer · %2$s Betten · %3$s Gäste',
 		),
+		'infos.titre'         => array(
+			'fr' => 'Bon à savoir', 'en' => 'Good to know', 'it' => 'Buono a sapersi',
+			'es' => 'Información útil', 'pt' => 'Bom saber', 'de' => 'Gut zu wissen',
+		),
+		'infos.pmr_non'       => array(
+			'fr' => 'Logement non accessible aux personnes à mobilité réduite (PMR) : une marche donne accès à la douche.',
+			'en' => 'Not accessible to people with reduced mobility: there is a step up to the shower.',
+			'it' => 'Alloggio non accessibile alle persone a mobilità ridotta: un gradino dà accesso alla doccia.',
+			'es' => 'Alojamiento no accesible para personas con movilidad reducida: hay un escalón para acceder a la ducha.',
+			'pt' => 'Alojamento não acessível a pessoas com mobilidade reduzida: há um degrau de acesso ao duche.',
+			'de' => 'Nicht barrierefrei für Personen mit eingeschränkter Mobilität: Zur Dusche führt eine Stufe.',
+		),
 		'platforms.titre'     => array(
 			'fr' => 'Aussi disponible sur', 'en' => 'Also available on', 'it' => 'Disponibile anche su',
 			'es' => 'También disponible en', 'pt' => 'Também disponível em', 'de' => 'Auch verfügbar auf',

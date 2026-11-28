@@ -70,3 +70,28 @@ function asteria_save_logement_meta( $post_id ) {
 	}
 }
 add_action( 'save_post_logement', 'asteria_save_logement_meta' );
+
+
+/**
+ * Informations réglementaires affichées sur la fiche du logement (rubrique « Bon à savoir »),
+ * traduites via asteria_t(). Clé = ID logement SuperHote.
+ */
+function asteria_logement_infos_keys( $post_id ) {
+	$par_logement = array(
+		'11424374' => array( 'infos.pmr_non' ), // Villa Asteria
+	);
+	$id = (string) get_post_meta( $post_id, '_logement_superhote_id', true );
+	return isset( $par_logement[ $id ] ) ? $par_logement[ $id ] : array();
+}
+
+function asteria_logement_infos( $post_id ) {
+	$keys = asteria_logement_infos_keys( $post_id );
+	if ( ! $keys ) {
+		return;
+	}
+	echo '<div class="logement-detail__infos"><h2>' . esc_html( asteria_t( 'infos.titre' ) ) . '</h2><ul>';
+	foreach ( $keys as $key ) {
+		echo '<li>' . esc_html( asteria_t( $key ) ) . '</li>';
+	}
+	echo '</ul></div>';
+}
