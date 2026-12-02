@@ -153,6 +153,72 @@ function asteria_translations() {
 			'pt' => 'A melhor tarifa está aqui, reservando diretamente: sem taxas de serviço de plataforma.',
 			'de' => 'Den besten Preis gibt es hier bei Direktbuchung: ohne Servicegebühren einer Plattform.',
 		),
+		'bandeau.par_nuit'    => array(
+			'fr' => '/ nuit', 'en' => '/ night', 'it' => '/ notte', 'es' => '/ noche', 'pt' => '/ noite', 'de' => '/ Nacht',
+		),
+		'bandeau.direct'      => array(
+			'fr' => 'Tarif direct, sans frais de plateforme', 'en' => 'Direct rate, no platform fees', 'it' => 'Tariffa diretta, senza commissioni di piattaforma',
+			'es' => 'Tarifa directa, sin gastos de plataforma', 'pt' => 'Tarifa direta, sem taxas de plataforma', 'de' => 'Direktpreis, ohne Plattformgebühren',
+		),
+		'bandeau.airbnb'      => array(
+			'fr' => '%1$s/5 sur Airbnb (%2$d avis)', 'en' => '%1$s/5 on Airbnb (%2$d reviews)', 'it' => '%1$s/5 su Airbnb (%2$d recensioni)',
+			'es' => '%1$s/5 en Airbnb (%2$d opiniones)', 'pt' => '%1$s/5 no Airbnb (%2$d avaliações)', 'de' => '%1$s/5 auf Airbnb (%2$d Bewertungen)',
+		),
+		'bandeau.superhost'   => array(
+			'fr' => 'Superhôte', 'en' => 'Superhost', 'it' => 'Superhost', 'es' => 'Superanfitrión', 'pt' => 'Superhost', 'de' => 'Superhost',
+		),
+		'bandeau.booking'     => array(
+			'fr' => '%1$s/10 sur Booking.com (%2$d avis)', 'en' => '%1$s/10 on Booking.com (%2$d reviews)', 'it' => '%1$s/10 su Booking.com (%2$d recensioni)',
+			'es' => '%1$s/10 en Booking.com (%2$d opiniones)', 'pt' => '%1$s/10 no Booking.com (%2$d avaliações)', 'de' => '%1$s/10 auf Booking.com (%2$d Bewertungen)',
+		),
+		'bandeau.cta'         => array(
+			'fr' => 'Voir les disponibilités et les prix', 'en' => 'Check availability and prices', 'it' => 'Vedi disponibilità e prezzi',
+			'es' => 'Ver disponibilidad y precios', 'pt' => 'Ver disponibilidade e preços', 'de' => 'Verfügbarkeit und Preise ansehen',
+		),
+		'compare.titre'       => array(
+			'fr' => 'Comparez avant de réserver', 'en' => 'Compare before you book', 'it' => 'Confronta prima di prenotare',
+			'es' => 'Compara antes de reservar', 'pt' => 'Compare antes de reservar', 'de' => 'Vor dem Buchen vergleichen',
+		),
+		'compare.direct'      => array(
+			'fr' => 'Ici, en direct', 'en' => 'Here, direct', 'it' => 'Qui, in diretta', 'es' => 'Aquí, directo', 'pt' => 'Aqui, direto', 'de' => 'Hier, direkt',
+		),
+		'compare.meilleur'    => array(
+			'fr' => 'Le tarif le plus bas', 'en' => 'The lowest rate', 'it' => 'La tariffa più bassa', 'es' => 'La tarifa más baja', 'pt' => 'A tarifa mais baixa', 'de' => 'Der niedrigste Preis',
+		),
+		'compare.direct_detail' => array(
+			'fr' => 'Paiement sécurisé, contact direct avec vos hôtes', 'en' => 'Secure payment, direct contact with your hosts', 'it' => 'Pagamento sicuro, contatto diretto con i tuoi host',
+			'es' => 'Pago seguro, contacto directo con tus anfitriones', 'pt' => 'Pagamento seguro, contacto direto com os seus anfitriões', 'de' => 'Sichere Zahlung, direkter Kontakt zu Ihren Gastgebern',
+		),
+		'compare.plus_cher'   => array(
+			'fr' => 'Environ +%d %% par rapport au tarif direct', 'en' => 'About +%d%% compared with the direct rate', 'it' => 'Circa +%d %% rispetto alla tariffa diretta',
+			'es' => 'Aprox. +%d %% respecto a la tarifa directa', 'pt' => 'Cerca de +%d %% face à tarifa direta', 'de' => 'Etwa +%d %% gegenüber dem Direktpreis',
+		),
+		'compare.frais'       => array(
+			'fr' => 'Tarif de la plateforme', 'en' => 'Platform rate', 'it' => 'Tariffa della piattaforma', 'es' => 'Tarifa de la plataforma', 'pt' => 'Tarifa da plataforma', 'de' => 'Preis der Plattform',
+		),
+		'compare.meme'        => array(
+			'fr' => 'Même logement, mêmes dates, avis des voyageurs', 'en' => 'Same property, same dates, guest reviews', 'it' => 'Stesso alloggio, stesse date, recensioni degli ospiti',
+			'es' => 'Mismo alojamiento, mismas fechas, opiniones de huéspedes', 'pt' => 'Mesmo alojamento, mesmas datas, avaliações dos hóspedes', 'de' => 'Gleiche Unterkunft, gleiche Daten, Gästebewertungen',
+		),
+		'compare.voir'        => array(
+			'fr' => 'Voir l\'annonce %s', 'en' => 'View the %s listing', 'it' => 'Vedi l\'annuncio %s', 'es' => 'Ver el anuncio en %s', 'pt' => 'Ver o anúncio no %s', 'de' => 'Inserat auf %s ansehen',
+		),
+		'logement.11423762.description' => array(
+			'fr' => '',
+			'en' => "Welcome to our QuietStay apartment.\n\nSelf check-in, fully automated.\n\nAn ideal base in a peaceful, friendly home, a 2-minute walk from Massy-Palaiseau station. Paris is 20 minutes away by RER B. Relax on the terrace, out of sight.",
+			'it' => "Benvenuti nel nostro appartamento QuietStay.\n\nCheck-in autonomo, completamente automatizzato.\n\nUna base ideale in un alloggio tranquillo e accogliente, a 2 minuti a piedi dalla stazione di Massy-Palaiseau. Parigi è a 20 minuti con la RER B. Rilassatevi in terrazza, al riparo dagli sguardi.",
+			'es' => "Bienvenidos a nuestro apartamento QuietStay.\n\nEntrada autónoma, totalmente automatizada.\n\nUna base ideal en un alojamiento tranquilo y acogedor, a 2 minutos a pie de la estación de Massy-Palaiseau. París está a 20 minutos en RER B. Relájate en la terraza, a salvo de miradas.",
+			'pt' => "Bem-vindos ao nosso apartamento QuietStay.\n\nEntrada autónoma, totalmente automatizada.\n\nUma base ideal num alojamento tranquilo e acolhedor, a 2 minutos a pé da estação de Massy-Palaiseau. Paris fica a 20 minutos de RER B. Relaxe no terraço, longe dos olhares.",
+			'de' => "Willkommen in unserer QuietStay-Wohnung.\n\nSelbstständiger Check-in, vollständig automatisiert.\n\nEin idealer Ausgangspunkt in einer ruhigen, freundlichen Unterkunft, 2 Gehminuten vom Bahnhof Massy-Palaiseau. Paris ist mit der RER B in 20 Minuten erreichbar. Entspannen Sie auf der Terrasse, vor Blicken geschützt.",
+		),
+		'equip.check-in-autonome'   => array( 'fr' => 'Check-in autonome', 'en' => 'Self check-in', 'it' => 'Check-in autonomo', 'es' => 'Entrada autónoma', 'pt' => 'Check-in autónomo', 'de' => 'Selbstständiger Check-in' ),
+		'equip.support-tel-sms'     => array( 'fr' => 'Support TEL / SMS', 'en' => 'Phone / SMS support', 'it' => 'Assistenza telefono / SMS', 'es' => 'Asistencia por teléfono / SMS', 'pt' => 'Apoio por telefone / SMS', 'de' => 'Support per Telefon / SMS' ),
+		'equip.menage-professionnel' => array( 'fr' => 'Ménage professionnel', 'en' => 'Professional cleaning', 'it' => 'Pulizia professionale', 'es' => 'Limpieza profesional', 'pt' => 'Limpeza profissional', 'de' => 'Professionelle Reinigung' ),
+		'equip.wifi-fibre'          => array( 'fr' => 'Wifi FIBRE', 'en' => 'Fibre Wi-Fi', 'it' => 'Wi-Fi in fibra', 'es' => 'Wifi de fibra', 'pt' => 'Wi-Fi de fibra', 'de' => 'Glasfaser-WLAN' ),
+		'equip.savon-et-gel-douche' => array( 'fr' => 'Savon et gel douche', 'en' => 'Soap and shower gel', 'it' => 'Sapone e gel doccia', 'es' => 'Jabón y gel de ducha', 'pt' => 'Sabonete e gel de duche', 'de' => 'Seife und Duschgel' ),
+		'equip.literie-de-qualite'  => array( 'fr' => 'Literie de qualité', 'en' => 'Quality bedding', 'it' => 'Biancheria da letto di qualità', 'es' => 'Ropa de cama de calidad', 'pt' => 'Roupa de cama de qualidade', 'de' => 'Hochwertige Betten' ),
+		'equip.cuisine-equipee'     => array( 'fr' => 'Cuisine équipée', 'en' => 'Fully equipped kitchen', 'it' => 'Cucina attrezzata', 'es' => 'Cocina equipada', 'pt' => 'Cozinha equipada', 'de' => 'Voll ausgestattete Küche' ),
+		'equip.serviettes-fournies' => array( 'fr' => 'Serviettes fournies', 'en' => 'Towels provided', 'it' => 'Asciugamani forniti', 'es' => 'Toallas incluidas', 'pt' => 'Toalhas fornecidas', 'de' => 'Handtücher inklusive' ),
 		'card.a_partir_de'    => array(
 			'fr' => 'À partir de', 'en' => 'From', 'it' => 'A partire da',
 			'es' => 'Desde', 'pt' => 'A partir de', 'de' => 'Ab',

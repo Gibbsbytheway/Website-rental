@@ -37,8 +37,13 @@ function asteria_logement_platform_urls( $post_id ) {
 		'Airbnb'      => trim( (string) get_post_meta( $post_id, '_logement_airbnb_url', true ) ),
 		'Booking.com' => trim( (string) get_post_meta( $post_id, '_logement_booking_url', true ) ),
 	);
-	if ( ! $urls['Airbnb'] && false !== strpos( get_post_field( 'post_name', $post_id ), 'villa' ) ) {
-		$urls['Airbnb'] = 'https://www.airbnb.fr/h/villa-asteria-thouars';
+	// Valeurs par défaut (annonces connues) tant que les champs de l'admin sont vides.
+	$data = function_exists( 'asteria_logement_confiance_data' ) ? asteria_logement_confiance_data( $post_id ) : array();
+	if ( ! $urls['Airbnb'] && ! empty( $data['airbnb_url'] ) ) {
+		$urls['Airbnb'] = $data['airbnb_url'];
+	}
+	if ( ! $urls['Booking.com'] && ! empty( $data['booking_url'] ) ) {
+		$urls['Booking.com'] = $data['booking_url'];
 	}
 	return array_filter( $urls );
 }

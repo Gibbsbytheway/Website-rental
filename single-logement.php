@@ -33,6 +33,7 @@ while ( have_posts() ) :
 	<?php if ( $widget_url ) : ?>
 		<?php // Texte lisible par Google (le contenu de l'iframe Superhôte ne compte pas pour le référencement de ce site). ?>
 		<section class="logement-intro container">
+			<?php asteria_logement_bandeau( get_the_ID(), $prix ); ?>
 			<?php if ( $voyageurs || $chambres || $lits ) : ?>
 				<p class="logement-detail__specs">
 					<?php echo esc_html( sprintf( asteria_t( 'card.specs' ), $chambres, $lits, $voyageurs ) ); ?>
@@ -43,7 +44,7 @@ while ( have_posts() ) :
 				<div class="logement-detail__amenities">
 					<ul>
 						<?php foreach ( array_filter( array_map( 'trim', explode( "\n", $equipements ) ) ) as $item ) : ?>
-							<li><?php echo esc_html( $item ); ?></li>
+							<li><?php echo esc_html( asteria_logement_equipement( $item ) ); ?></li>
 						<?php endforeach; ?>
 					</ul>
 				</div>
@@ -83,7 +84,7 @@ while ( have_posts() ) :
 						<h2><?php esc_html_e( 'Ce que propose ce logement', 'asteria-pulsar' ); ?></h2>
 						<ul>
 							<?php foreach ( array_filter( array_map( 'trim', explode( "\n", $equipements ) ) ) as $item ) : ?>
-								<li><?php echo esc_html( $item ); ?></li>
+								<li><?php echo esc_html( asteria_logement_equipement( $item ) ); ?></li>
 							<?php endforeach; ?>
 						</ul>
 					</div>
@@ -110,30 +111,7 @@ while ( have_posts() ) :
 		</section>
 	<?php endif; ?>
 
-	<?php $platforms = asteria_logement_platform_urls( get_the_ID() ); ?>
-	<?php if ( $platforms ) : ?>
-		<section class="logement-platforms container">
-			<p class="logement-platforms__note"><?php echo esc_html( asteria_t( 'platforms.note' ) ); ?></p>
-			<p class="logement-platforms__title"><?php echo esc_html( asteria_t( 'platforms.titre' ) ); ?></p>
-			<ul class="logement-platforms__list">
-				<?php foreach ( $platforms as $name => $url ) : ?>
-					<?php
-					$logo_file = 'assets/img/platforms/' . sanitize_title( strtok( $name, '.' ) ) . '.png';
-					$has_logo  = file_exists( get_template_directory() . '/' . $logo_file );
-					?>
-					<li>
-						<a class="<?php echo $has_logo ? 'platform-logo' : 'btn btn--outline'; ?>" href="<?php echo esc_url( $url ); ?>" target="_blank" rel="noopener">
-							<?php if ( $has_logo ) : ?>
-								<img src="<?php echo esc_url( get_template_directory_uri() . '/' . $logo_file ); ?>" alt="<?php echo esc_attr( $name ); ?>" height="32" loading="lazy" />
-							<?php else : ?>
-								<?php echo esc_html( $name ); ?>
-							<?php endif; ?>
-						</a>
-					</li>
-				<?php endforeach; ?>
-			</ul>
-		</section>
-	<?php endif; ?>
+	<?php asteria_logement_comparaison( get_the_ID() ); ?>
 
 <?php endwhile; ?>
 
