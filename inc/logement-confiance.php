@@ -27,7 +27,8 @@ function asteria_logement_confiance_data( $post_id ) {
 			'superhost'    => true,
 			'booking_note' => 9.6,
 			'booking_avis' => 61,
-			'majorations'  => array( 'site' => 15, 'Airbnb' => 20, 'Booking.com' => 17 ),
+			// Pas d'écart chiffré affiché : il doit venir d'un relevé du prix final tout compris
+			// (nuits + ménage + linge + taxe de séjour) sur chaque canal, pas des majorations SuperHote.
 			'photos'       => array( 'quietstay-sejour.jpg', 'quietstay-chambre-botanique.jpg', 'quietstay-chambre-tropicale.jpg' ),
 		),
 		'11424374' => array( // Villa Asteria
