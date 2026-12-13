@@ -52,7 +52,11 @@ function asteria_redirect_blog_pages() {
 	if ( is_admin() ) {
 		return;
 	}
-	if ( is_singular( 'post' ) || is_author() || is_category() || is_tag() || is_date() || is_feed() ) {
+	// L'article d'exemple, une fois à la corbeille, tomberait en 404 : on le redirige lui aussi.
+	$path = trim( (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? wp_unslash( $_SERVER['REQUEST_URI'] ) : '', PHP_URL_PATH ), '/' );
+	$is_sample_post = is_404() && 'hello-world' === $path;
+
+	if ( $is_sample_post || is_singular( 'post' ) || is_author() || is_category() || is_tag() || is_date() || is_feed() ) {
 		wp_safe_redirect( home_url( '/' ), 301 );
 		exit;
 	}
