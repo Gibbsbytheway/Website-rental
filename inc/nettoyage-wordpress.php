@@ -43,6 +43,14 @@ add_filter(
 	}
 );
 
+/*
+ * Préchargement spéculatif de WordPress (6.8+) désactivé : son script
+ * « speculationrules » contient le motif "/*", que Googlebot prend pour une
+ * adresse et signale en 404 (https://asteria-pulsar.fr/*) dans la Search Console.
+ * En mode « conservative », le gain de vitesse était négligeable.
+ */
+add_filter( 'wp_speculation_rules_configuration', '__return_null' );
+
 /* Plus de liens vers les flux RSS dans l'en-tête des pages. */
 remove_action( 'wp_head', 'feed_links', 2 );
 remove_action( 'wp_head', 'feed_links_extra', 3 );
