@@ -88,6 +88,8 @@ function asteria_seo_head() {
 		$type        = 'article';
 	} elseif ( is_front_page() ) {
 		$url = home_url( '/' );
+	} elseif ( is_post_type_archive( 'logement' ) ) {
+		$url = get_post_type_archive_link( 'logement' );
 	} elseif ( is_singular() ) {
 		$url  = get_permalink();
 		$text = wp_strip_all_tags( get_post_field( 'post_content', get_queried_object_id() ) );
@@ -105,6 +107,12 @@ function asteria_seo_head() {
 	printf( '<meta property="og:image" content="%s" />' . "\n", esc_url( $image ) );
 	if ( $url ) {
 		printf( '<meta property="og:url" content="%s" />' . "\n", esc_url( $url ) );
+	}
+	// WordPress ne pose la balise canonique que sur les pages et fiches (is_singular) :
+	// on l'ajoute à l'accueil et à la liste des logements, sinon Google voit leurs
+	// variantes (?lang=en, ?lang=it…) comme des doublons sans URL canonique.
+	if ( $url && ! is_singular() ) {
+		printf( '<link rel="canonical" href="%s" />' . "\n", esc_url( $url ) );
 	}
 	echo '<meta property="og:locale" content="fr_FR" />' . "\n";
 	echo '<meta name="twitter:card" content="summary_large_image" />' . "\n";
